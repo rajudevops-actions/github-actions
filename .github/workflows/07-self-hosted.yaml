@@ -5,6 +5,6 @@ jobs: # Pipeline. One workflow can have multiple pipelines
     runs-on: self-hosted # Linux OS. We can have windows or MAC
     steps: # stages
       - name: step1 
-        run: echo "Hello World"
-      - name: step2 
+        run: echo "Hello World" 
+      - name: step2
         run: echo "Hello GitHub Actions"
